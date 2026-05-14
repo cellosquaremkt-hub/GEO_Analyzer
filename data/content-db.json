@@ -1,0 +1,43 @@
+[
+  {
+    "no": 1,
+    "url": "https://www.cello-square.com/kr-ko/blog/view-101.html",
+    "category": "물류 용어집",
+    "title": "풀필먼트 물류란 무엇인가",
+    "views": 18420,
+    "published": "2025-04-18",
+    "summary": "이커머스 운영자가 알아야 할 풀필먼트 물류의 개념, 프로세스, 비용 구조를 정리한 용어 해설 콘텐츠입니다.",
+    "keywords": ["풀필먼트", "물류센터", "이커머스 물류"],
+    "related_internal_urls": [
+      "https://www.cello-square.com/kr-ko/blog/view-102.html",
+      "https://www.cello-square.com/kr-ko/blog/view-103.html"
+    ]
+  },
+  {
+    "no": 2,
+    "url": "https://www.cello-square.com/kr-ko/blog/view-102.html",
+    "category": "이커머스 트렌드",
+    "title": "크로스보더 이커머스 물류 전략",
+    "views": 23110,
+    "published": "2025-06-02",
+    "summary": "해외 판매자가 크로스보더 이커머스에서 배송 리드타임, 통관, 반품을 설계할 때 참고할 수 있는 전략 가이드입니다.",
+    "keywords": ["크로스보더", "이커머스", "통관", "해외배송"],
+    "related_internal_urls": [
+      "https://www.cello-square.com/kr-ko/blog/view-101.html"
+    ]
+  },
+  {
+    "no": 3,
+    "url": "https://www.cello-square.com/kr-ko/blog/view-103.html",
+    "category": "전문가 컬럼",
+    "title": "AI 시대의 공급망 가시성 개선 방안",
+    "views": 15670,
+    "published": "2025-07-15",
+    "summary": "AI와 데이터 기반 의사결정으로 공급망 가시성을 높이고 물류 리스크를 줄이는 실무 관점을 설명합니다.",
+    "keywords": ["공급망 가시성", "AI 물류", "리스크 관리"],
+    "related_internal_urls": [
+      "https://www.cello-square.com/kr-ko/blog/view-101.html",
+      "https://www.cello-square.com/kr-ko/blog/view-102.html"
+    ]
+  }
+]

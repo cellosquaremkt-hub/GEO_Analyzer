@@ -1,0 +1,44 @@
+@config "../tailwind.config.ts";
+@import "tailwindcss";
+
+:root {
+  --background: #f4f5f7;
+  --foreground: #1a1d23;
+  --card: #ffffff;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-geo-bg: #f4f5f7;
+  --color-geo-card: #ffffff;
+  --color-geo-ink: #1a1d23;
+  --color-geo-must-bg: #fee2e2;
+  --color-geo-must-text: #dc2626;
+  --color-geo-recommend-bg: #fef9c3;
+  --color-geo-recommend-text: #b45309;
+  --color-geo-enhance-bg: #dbeafe;
+  --color-geo-enhance-text: #1d4ed8;
+  --color-geo-current-bg: #fff5f5;
+  --color-geo-current-border: #fecaca;
+  --color-geo-improved-bg: #f0fdf4;
+  --color-geo-improved-border: #bbf7d0;
+  --color-geo-link-bg: #f0f4ff;
+  --color-geo-link-border: #c7d7f9;
+  --font-sans: "Noto Sans KR", Arial, Helvetica, sans-serif;
+  --font-mono: "JetBrains Mono", "Courier New", monospace;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: "Noto Sans KR", Arial, Helvetica, sans-serif;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
